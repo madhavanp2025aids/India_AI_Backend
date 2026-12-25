@@ -9,4 +9,4 @@ RUN npx prisma generate
 RUN npm run build
 
 EXPOSE 4000
-CMD ["npm", "start"]
+CMD ["sh", "-c", "npm run db:migrate && npm start"]
